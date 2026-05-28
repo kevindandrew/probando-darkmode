@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" id="todo" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="./src/main.js" defer type="module"></script>
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>libreria</title>
+  </head>
+  <body class="bg-white dark:text-white dark:bg-slate-600">
+    <header
+      class="flex items-center justify-between px-4 bg-red-600 text-white py-2 dark:bg-slate-900"
+    >
+      <img
+        src="https://static.vecteezy.com/system/resources/thumbnails/020/402/234/small/library-book-reading-abstract-icon-or-emblem-vector.jpg"
+        alt="logo de la empresa library"
+        class="h-14 rounded-2xl"
+      />
+      <!-- From Uiverse.io by RiccardoRapelli -->
+      <label class="switch">
+        <input id="input" type="checkbox" checked="darkTheme" />
+        <div class="slider round">
+          <div class="sun-moon">
+            <svg id="moon-dot-1" class="moon-dot" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="moon-dot-2" class="moon-dot" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="moon-dot-3" class="moon-dot" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="light-ray-1" class="light-ray" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="light-ray-2" class="light-ray" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="light-ray-3" class="light-ray" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+
+            <svg id="cloud-1" class="cloud-dark" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="cloud-2" class="cloud-dark" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="cloud-3" class="cloud-dark" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="cloud-4" class="cloud-light" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="cloud-5" class="cloud-light" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+            <svg id="cloud-6" class="cloud-light" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="50"></circle>
+            </svg>
+          </div>
+          <div class="stars">
+            <svg id="star-1" class="star" viewBox="0 0 20 20">
+              <path
+                d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+              ></path>
+            </svg>
+            <svg id="star-2" class="star" viewBox="0 0 20 20">
+              <path
+                d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+              ></path>
+            </svg>
+            <svg id="star-3" class="star" viewBox="0 0 20 20">
+              <path
+                d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+              ></path>
+            </svg>
+            <svg id="star-4" class="star" viewBox="0 0 20 20">
+              <path
+                d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z"
+              ></path>
+            </svg>
+          </div>
+        </div>
+      </label>
+
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="size-8"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+        />
+      </svg>
+    </header>
+    <main>
+      <div
+        class="relative h-72 flex items-center justify-center overflow-hidden"
+      >
+        <!-- Flecha izquierda -->
+        <button
+          class="absolute left-1 z-10 text-white bg-black/40 rounded-full p-2"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-8"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 19.5 8.25 12l7.5-7.5"
+            />
+          </svg>
+        </button>
+
+        <!-- Imagen -->
+        <img
+          src="https://static.eldiario.es/clip/f3c3436b-c8f1-4193-938c-dd01205bd9b8_16-9-discover-aspect-ratio_default_0.jpg"
+          alt="hero de la libreria"
+          class="h-full w-full object-cover"
+        />
+
+        <!-- Flecha derecha -->
+        <button
+          class="absolute right-1 z-10 text-white bg-black/40 rounded-full p-2"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-8"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m8.25 4.5 7.5 7.5-7.5 7.5"
+            />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-col items-center mt-4">
+        <h2>Categorias</h2>
+        <div
+          class="flex items-center justify-center border border-black rounded-2xl p-1 mt-6 dark:border-white"
+        >
+          <input type="text" class="outline-none" />
+          <button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+              />
+            </svg>
+          </button>
+        </div>
+        <div
+          class="grid grid-cols-1 gap-4 p-2 mt-8 md:grid-cols-2 lg:grid-cols-3"
+        >
+          <a
+            href=""
+            class="flex flex-col items-center bg-red-600 border border-gray-200 rounded-lg shadow-sm md:flex-row md:max-w-xl hover:bg-gray-100 dark:bg-slate-900"
+          >
+            <img
+              class="object-cover w-full rounded-t-lg h-56 md:h-auto md:w-48 md:rounded-none md:rounded-s-lg object-center"
+              src="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1566845788-51f03Gf-IQL.jpg?crop=0.983xw:1xh;center,top&resize=980:*"
+              alt=""
+            />
+            <div class="flex flex-col justify-between p-4 leading-normal">
+              <h5 class="mb-2 text-2xl font-bold tracking-tight text-white">
+                LIBROS DE TERROR
+              </h5>
+              <p class="mb-3 font-normal text-white">
+                En esta categoria encontraras las mejores obras de terror.
+              </p>
+            </div>
+          </a>
+          <a
+            href=""
+            class="dark:bg-slate-900 flex flex-col items-center bg-red-600 border border-gray-200 rounded-lg shadow-sm md:flex-row md:max-w-xl hover:bg-gray-100"
+          >
+            <img
+              class="object-cover w-full rounded-t-lg h-56 md:h-auto md:w-48 md:rounded-none md:rounded-s-lg object-center"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-kE0n6ifYY1Ewmp8iDrvZLB4kWYz3hCx80g&s"
+              alt=""
+            />
+            <div class="flex flex-col justify-between p-4 leading-normal">
+              <h5 class="mb-2 text-2xl font-bold tracking-tight text-white">
+                Comedia Romantica
+              </h5>
+              <p class="mb-3 font-normal text-white">
+                En esta seccion encontraras las mejores obras de literatura
+                Romantica.
+              </p>
+            </div>
+          </a>
+          <a
+            href=""
+            class="dark:bg-slate-900 flex flex-col items-center bg-red-600 border border-gray-200 rounded-lg shadow-sm md:flex-row md:max-w-xl hover:bg-gray-100"
+          >
+            <img
+              class="object-cover w-full rounded-t-lg h-56 md:h-auto md:w-48 md:rounded-none md:rounded-s-lg object-center"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQFs-nqMcjM10S-Vw3jknsS64Cyw-mD0HRhw&s"
+              alt=""
+            />
+            <div class="flex flex-col justify-between p-4 leading-normal">
+              <h5 class="mb-2 text-2xl font-bold tracking-tight text-white">
+                LIBROS DE Ciencia Ficcion.
+              </h5>
+              <p class="mb-3 font-normal text-white">
+                En esta categoria encontraras las mejores libros de ciencia
+                Ficcion.
+              </p>
+            </div>
+          </a>
+          <a
+            href=""
+            class="dark:bg-slate-900 flex flex-col items-center bg-red-600 border border-gray-200 rounded-lg shadow-sm md:flex-row md:max-w-xl hover:bg-gray-100"
+          >
+            <img
+              class="object-cover w-full rounded-t-lg h-56 md:h-auto md:w-48 md:rounded-none md:rounded-s-lg object-center"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5jaJhrl6V8KqDDnDG_r53hjkNoCFAfqOkdA&s"
+              alt=""
+            />
+            <div class="flex flex-col justify-between p-4 leading-normal">
+              <h5 class="mb-2 text-2xl font-bold tracking-tight text-white">
+                Manga
+              </h5>
+              <p class="mb-3 font-normal text-white">
+                En esta categoria encontraras las mejores obras de Manga.
+              </p>
+            </div>
+          </a>
+          <a
+            href=""
+            class="dark:bg-slate-900 flex flex-col items-center bg-red-600 border border-gray-200 rounded-lg shadow-sm md:flex-row md:max-w-xl hover:bg-gray-100"
+          >
+            <img
+              class="object-cover w-full rounded-t-lg h-56 md:h-auto md:w-48 md:rounded-none md:rounded-s-lg object-center"
+              src="https://m.media-amazon.com/images/I/713nEf55PkL._AC_UF1000,1000_QL80_.jpg"
+              alt=""
+            />
+            <div class="flex flex-col justify-between p-4 leading-normal">
+              <h5 class="mb-2 text-2xl font-bold tracking-tight text-white">
+                LIBROS INFANTILES
+              </h5>
+              <p class="mb-3 font-normal text-white">
+                En esta categoria encontraras las mejores libros infantiles.
+              </p>
+            </div>
+          </a>
+          <a
+            href=""
+            class="dark:bg-slate-900 flex flex-col items-center bg-red-600 border border-gray-200 rounded-lg shadow-sm md:flex-row md:max-w-xl hover:bg-gray-100"
+          >
+            <img
+              class="object-cover w-full rounded-t-lg h-56 md:h-auto md:w-48 md:rounded-none md:rounded-s-lg object-center"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-yQEJLsdDaSzJ84kRpFRdwWHsVfdbSq8WIw&s"
+              alt=""
+            />
+            <div class="flex flex-col justify-between p-4 leading-normal">
+              <h5 class="mb-2 text-2xl font-bold tracking-tight text-white">
+                LIBROS DE Economia
+              </h5>
+              <p class="mb-3 font-normal text-white">
+                En esta categoria encontraras las mejores libros para aprender
+                economia.
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
